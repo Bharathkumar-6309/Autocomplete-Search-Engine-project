@@ -1,6 +1,6 @@
 # 🔍 Autocomplete Search Engine (Trie-Powered)
 
-A full-stack autocomplete search engine built with a **Trie (Prefix Tree)** data structure for ultra-fast prefix-based lookups. Features a FastAPI backend, React frontend, and optional Firebase Firestore persistence.
+A full-stack autocomplete search engine built with a **Trie (Prefix Tree)** data structure for ultra-fast prefix-based lookups. Features a FastAPI backend, React frontend
 
 ---
 
@@ -245,7 +245,6 @@ For thousands of words the Trie is highly efficient:
 - **Memory**: ~500MB handles ~1M words (estimated)
 - **Search speed**: Sub-millisecond for most queries (see `elapsed_ms` in responses)
 - **Concurrent requests**: FastAPI is async — handles many simultaneous searches
-- **Firebase**: Lazy-load only on startup; all reads served from in-memory Trie
 
 For production scale (millions of words), consider:
 - Redis Trie with sorted sets
