@@ -197,33 +197,10 @@ Increment frequency when user clicks a suggestion.
 Get most frequently searched queries.
 
 ---
-
-## 🔥 Firebase Setup
-
-Firebase is **optional** — the app works in fully in-memory mode without it. When connected, Firebase provides:
 - Persistent word storage (survives restarts)
 - Search history analytics
 - Popular searches ranking
 
-### Steps to enable Firebase:
-
-1. Go to [Firebase Console](https://console.firebase.google.com)
-2. Create a new project
-3. Enable **Firestore Database**
-4. Go to Project Settings → Service Accounts → Generate new private key
-5. Save as `backend/serviceAccountKey.json`
-6. Set environment variable:
-
-```bash
-export FIREBASE_CREDENTIALS_PATH=serviceAccountKey.json
-```
-
-Or use `.env` file:
-```
-FIREBASE_CREDENTIALS_PATH=serviceAccountKey.json
-```
-
-### Firestore Collections
 
 | Collection       | Document ID | Fields |
 |-----------------|-------------|--------|
