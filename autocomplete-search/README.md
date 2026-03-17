@@ -30,7 +30,7 @@ autocomplete-search/
 │   │   └── index.html
 │   ├── package.json
 │   └── .env.example
-├── firebase-config/
+├── firebase-config/      
 │   └── firebaseConfig.js    # Firebase setup template + Security Rules
 └── README.md
 ```
